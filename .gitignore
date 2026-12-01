@@ -1,0 +1,17 @@
+# entorno
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.vscode/
+
+# datos y salidas (pesados, no van a GitHub)
+Partidas/
+entrenamiento/data/
+entrenamiento/pesos/
+entrenamiento/runs/
+*.jsonl
+*.log
+*.bak
+NoBias.zip
